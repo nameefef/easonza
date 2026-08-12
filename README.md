@@ -1,4 +1,6 @@
-# OpenClaw 🦞 — Your assistant, on your devices, in your chats
+# EasonZA 🦞 — a personal fork of OpenClaw
+
+> **This is [nameefef](https://github.com/nameefef)'s personal fork of [OpenClaw](https://github.com/openclaw/openclaw)**, used and modified under the [MIT License](LICENSE). It is not affiliated with or endorsed by the OpenClaw Foundation. All functionality below is OpenClaw's — see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for attribution — and links to docs, npm, Discord, and CI point to the upstream project unless noted.
 
 <p align="center">
   <picture>
@@ -8,14 +10,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/openclaw/openclaw/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/openclaw/openclaw/ci.yml?branch=main&style=flat-square&label=ci" alt="CI status"></a>
-  <a href="https://www.npmjs.com/package/openclaw"><img src="https://img.shields.io/npm/v/openclaw?style=flat-square&label=npm" alt="npm version"></a>
+  <a href="https://github.com/openclaw/openclaw/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/openclaw/openclaw/ci.yml?branch=main&style=flat-square&label=upstream%20ci" alt="Upstream CI status"></a>
+  <a href="https://www.npmjs.com/package/openclaw"><img src="https://img.shields.io/npm/v/openclaw?style=flat-square&label=upstream%20npm" alt="Upstream npm version"></a>
   <a href="https://nodejs.org"><img src="https://img.shields.io/node/v/openclaw?style=flat-square" alt="Node.js version"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License: MIT"></a>
   <a href="https://discord.gg/clawd"><img src="https://img.shields.io/discord/1456350064065904867?label=discord&logo=discord&logoColor=white&color=5865F2&style=flat-square" alt="Discord"></a>
 </p>
 
-OpenClaw is a personal AI assistant that runs on your devices and meets you in the channels you already use. It is designed for a single operator and connects models, tools, messaging channels, and optional companion apps through one Gateway.
+OpenClaw (the upstream project this fork is based on) is a personal AI assistant that runs on your devices and meets you in the channels you already use. It is designed for a single operator and connects models, tools, messaging channels, and optional companion apps through one Gateway.
 
 [Website](https://openclaw.ai) · [Docs](https://docs.openclaw.ai) · [Getting started](https://docs.openclaw.ai/start/getting-started) · [Showcase](https://docs.openclaw.ai/start/showcase) · [FAQ](https://docs.openclaw.ai/help/faq) · [Vision](VISION.md) · [DeepWiki](https://deepwiki.com/openclaw/openclaw)
 
@@ -82,14 +84,14 @@ Tools run on the host for the main session unless you configure sandboxing. Read
 The repository is a pnpm workspace. Plain `npm install` at the repository root is not supported.
 
 ```bash
-git clone https://github.com/openclaw/openclaw.git
-cd openclaw
+git clone https://github.com/nameefef/easonza.git
+cd easonza
 pnpm install
 pnpm build
 pnpm ui:build
 ```
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the contribution workflow and the [source setup guide](https://docs.openclaw.ai/start/setup) for the development loop.
+This fork otherwise follows upstream OpenClaw's development workflow — see [CONTRIBUTING.md](CONTRIBUTING.md) and the [source setup guide](https://docs.openclaw.ai/start/setup) for the development loop.
 
 ## Community
 
